@@ -1,0 +1,41 @@
+# ============================================================
+# requirements.txt — Lists every Python library this project needs.
+#
+# HOW IT WORKS:
+#   When you run:  pip install -r requirements.txt
+#   Python's package manager (pip) reads this file and installs
+#   every library listed here. This way anyone who clones your
+#   project can get the exact same dependencies.
+#
+# WHY PIN VERSIONS?
+#   "requests>=2.31" means "version 2.31 or higher".
+#   This avoids breaking changes from future versions while
+#   still allowing security patches.
+# ============================================================
+
+# --- Core scanning & parsing (no extra deps needed, uses stdlib) ---
+
+# --- AI & CVE lookup ---
+google-generativeai>=0.4.0    # Google's Gemini API client library
+requests>=2.31.0              # HTTP client — used to call the NVD API
+
+# --- Report generation ---
+jinja2>=3.1.0                 # Template engine — fills in Markdown reports
+colorama>=0.4.6               # Cross-platform colored terminal output
+
+# --- Configuration ---
+pyyaml>=6.0                   # Reads YAML config files into Python dicts
+
+# --- Database ---
+# sqlite3 is built into Python — no install needed!
+
+# --- Asset graph visualization ---
+networkx>=3.1                 # Graph data structure library
+matplotlib>=3.7               # Plotting library — exports graph as PNG
+
+# --- FastAPI REST API ---
+fastapi>=0.104.0              # Modern async web framework
+uvicorn>=0.24.0               # ASGI server — runs FastAPI apps
+
+# --- Testing ---
+pytest>=7.4.0                 # Test runner
